@@ -140,13 +140,15 @@ GitHub Pages is now configured. You only need to do this once.
 
 ## Step 7 — Publish to GitHub Pages
 
+**Deploying** means publishing your site to the internet so anyone can visit it at a public URL. Until now, the site existed only on your machine. After this step, it is live.
+
 Stop the local server (Ctrl+C), then run:
 
 ```
 mkdocs gh-deploy
 ```
 
-This command builds the site and pushes it to the `gh-pages` branch you configured in Step 6. GitHub Pages serves from that branch.
+This command builds the HTML site and pushes it to the `gh-pages` branch you configured in Step 6. GitHub Pages serves from that branch.
 
 After the command completes, your site will be live at:
 `https://[your-github-username].github.io/[your-repo-name]/`
