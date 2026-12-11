@@ -59,7 +59,7 @@ What would the AI have to guess? What specific fact is not stated clearly enough
 
 ## Save your answers
 
-> **Editing Markdown on GitHub:** Press `.` (period) on any GitHub repository page to open **github.dev** — VS Code in your browser with Markdown preview. No installation required. This is how you will create and edit Markdown files throughout this course.
+> **Editing Markdown on GitHub:** Press `.` (period) on any GitHub repository page to open **github.dev** — VS Code in your browser with Markdown preview. No installation required. This is how you will create and edit Markdown files throughout this course. Use your browser's split view to keep these exercise instructions visible on one side and github.dev open on the other.
 
 1. Go to your forked repository on GitHub and press `.` (period) to open github.dev.
 2. In the **Explorer** panel on the left, navigate to `students/lesson-01/`.
