@@ -17,7 +17,7 @@ You will use a GitHub repository throughout this course. Set it up now — it ta
 
 You now have your own copy of the course repository. You will save your exercise answers here in Lessons 1–3. In Lesson 4, you will create a separate repository for your documentation project.
 
-> **Getting unstuck:** When you encounter something you do not know how to do, ask [Claude.ai](https://claude.ai) before asking the instructor. This is an AI course — using AI to solve technical problems is part of the practice. Tell Claude your operating system (Windows or Mac) and describe exactly what you need to do. For example: *"I am on a Mac. How do I fork a GitHub repository?"*
+> **Getting unstuck:** If you encounter something you do not know how to do, [Claude.ai](https://claude.ai) can walk you through it immediately. Tell it your operating system (Windows or Mac) and describe what you need. For example: *"I am on a Mac. How do I fork a GitHub repository?"* Using AI to solve technical problems is part of this course.
 
 ---
 
