@@ -1,0 +1,19 @@
+openapi: 3.1.0
+info:
+  title: SecurePath API
+  version: 4.2.0
+paths:
+  /api/v1/passkeys:
+    get:
+      summary: List enrolled passkeys
+      parameters:
+        - name: user_id
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of passkeys for the user
+        "401":
+          description: Unauthorized — invalid or missing token
