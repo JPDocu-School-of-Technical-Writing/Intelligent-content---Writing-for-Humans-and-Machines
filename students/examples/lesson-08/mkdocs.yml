@@ -1,0 +1,4 @@
+site_name: SecurePath Documentation
+docs_dir: docs
+theme:
+  name: material
