@@ -13,7 +13,7 @@ This procedure explains how to sign in to SecurePath using a passkey enrolled on
 
 ## Prerequisites
 
-- A passkey enrolled on this device (see How to Enroll a Passkey)
+- A passkey enrolled on this device (see [How to Enroll a Passkey](../lesson-04/sample-task-topic.md))
 - SecurePath version 4.2 or later installed
 
 ## Steps
