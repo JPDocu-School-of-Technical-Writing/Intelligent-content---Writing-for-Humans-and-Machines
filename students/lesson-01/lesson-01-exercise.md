@@ -59,13 +59,14 @@ What would the AI have to guess? What specific fact is not stated clearly enough
 
 ## Save your answers
 
-1. Go to the main page of your forked repository.
-2. Click into the `students/lesson-01/` folder.
-3. Click **Add file** → **Create new file**.
-4. In the filename field, type: `lesson-01-answers.md`
-5. Write your answers to Question 1 and Question 2. Be specific: include the exact words or phrases from the document that you are referring to.
-6. Scroll down to **Commit changes**, leave the default branch selected, and click **Commit changes**.
-7. Enter the commit message: `Lesson 1 answers`
+> **Editing Markdown on GitHub:** Press `.` (period) on any GitHub repository page to open **github.dev** — VS Code in your browser with Markdown preview. No installation required. This is how you will create and edit Markdown files throughout this course.
+
+1. Go to your forked repository on GitHub and press `.` (period) to open github.dev.
+2. In the **Explorer** panel on the left, navigate to `students/lesson-01/`.
+3. Right-click the folder and select **New File**. Name it `lesson-01-answers.md` and press Enter.
+4. Write your answers to Question 1 and Question 2. Be specific: include the exact words or phrases from the document that you are referring to.
+5. Press `Ctrl+Shift+V` (Windows/Linux) or `Cmd+Shift+V` (Mac) to preview the rendered Markdown.
+6. Open the **Source Control** panel (`Ctrl+Shift+G` or `Cmd+Shift+G`). Click **+** next to your file to stage it. Type the commit message `Lesson 1 answers` and click **Commit & Push**.
 
 ---
 

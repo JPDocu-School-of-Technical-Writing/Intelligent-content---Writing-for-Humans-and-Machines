@@ -73,6 +73,8 @@ Use only the facts below. Do not add facts that are not listed here — if the t
 
 ## Step 2 — Build the folder structure
 
+> **Opening the editor:** Press `.` (period) on your securepath-docs repository page to open **github.dev** — VS Code in your browser with Markdown preview. No installation required. You will use github.dev to create and edit all Markdown files in this lesson. Press `Ctrl+Shift+V` (Windows/Linux) or `Cmd+Shift+V` (Mac) on a `.md` file to open the rendered preview.
+
 For each of the three folders below, create a placeholder file to initialize the folder.
 
 | Folder path | Placeholder file | Note |
@@ -82,13 +84,13 @@ For each of the three folders below, create a placeholder file to initialize the
 | `docs/reference/` | `.gitkeep` | Reference topics |
 | `docs/qa/` | `.gitkeep` | Q&A topics — stays empty until Lesson 6 |
 
-For each folder: click **Add file → Create new file**, type the full path (e.g. `docs/concepts/.gitkeep`), and commit.
+For each folder: in github.dev, click the **New File** icon in the Explorer panel header, type the full path (e.g. `docs/concepts/.gitkeep`), and press Enter. Commit all four files via the **Source Control** panel (`Ctrl+Shift+G` or `Cmd+Shift+G`).
 
 ---
 
 ## Step 3 — Write the Concept topic
 
-Navigate to `docs/concepts/`. Create a new file named `what-is-a-passkey.md`.
+In the **Explorer** panel, navigate to `docs/concepts/` and create a new file named `what-is-a-passkey.md`.
 
 Use this template:
 
@@ -116,7 +118,7 @@ Commit with the message: `Add Concept topic: What Is a Passkey?`
 
 ## Step 4 — Write the Task topic
 
-Navigate to `docs/tasks/`. Create a new file named `how-to-enroll-a-passkey.md`.
+In the **Explorer** panel, navigate to `docs/tasks/` and create a new file named `how-to-enroll-a-passkey.md`.
 
 Use this template:
 
@@ -155,7 +157,7 @@ Commit with the message: `Add Task topic: How to Enroll a Passkey`
 
 ## Step 5 — Write the Reference topic
 
-Navigate to `docs/reference/`. Create a new file named `passkey-compatibility.md`.
+In the **Explorer** panel, navigate to `docs/reference/` and create a new file named `passkey-compatibility.md`.
 
 Use this template:
 

@@ -147,13 +147,13 @@ Copy this table and fill in the Type and Reasoning columns. You will save it to 
 
 ## Save your answers
 
-1. Go to the main page of your forked repository.
-2. Click into the `students/lesson-02/` folder.
-3. Click **Add file** → **Create new file**.
-4. In the filename field, type: `lesson-02-answers.md`
-5. Paste your completed classification table with both columns filled in.
-6. Scroll down to **Commit changes**, leave the default branch selected, and click **Commit changes**.
-7. Enter the commit message: `Lesson 2 answers`
+> **Reminder:** Press `.` (period) on your repository page to open **github.dev** — VS Code in your browser. See Exercise 1 for a full walkthrough.
+
+1. Go to your forked repository on GitHub and press `.` (period) to open github.dev.
+2. In the **Explorer** panel, navigate to `students/lesson-02/`.
+3. Right-click the folder and select **New File**. Name it `lesson-02-answers.md` and press Enter.
+4. Paste your completed classification table with both columns filled in.
+5. Open the **Source Control** panel (`Ctrl+Shift+G` or `Cmd+Shift+G`). Stage your file, type the commit message `Lesson 2 answers`, and click **Commit & Push**.
 
 ---
 
