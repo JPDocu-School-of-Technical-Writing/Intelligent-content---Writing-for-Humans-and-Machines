@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="how-to-enroll-a-passkey">
+  <title>How to Enroll a Passkey</title>
+  <taskbody>
+    <section><title>Summary</title>
+      <p>Enroll a passkey to sign in to SecurePath using device biometrics instead of an account password.</p>
+    </section>
+    <prereq>
+      <p>Before you begin:</p>
+      <ul>
+        <li>SecurePath version 4.2 or later is installed.</li>
+        <li>Your device runs iOS 16 or later, Android 9 or later, or Windows 10 version 1903 or later.</li>
+        <li>You are signed in to your SecurePath account.</li>
+      </ul>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Open SecurePath.</cmd>
+      </step>
+      <step>
+        <cmd>Tap <uicontrol>Settings</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>Tap <uicontrol>Security</uicontrol>, then tap <uicontrol>Passkeys</uicontrol>.</cmd>
+        <stepresult>The Passkeys screen opens, showing registered passkeys.</stepresult>
+      </step>
+      <step>
+        <cmd>Tap <uicontrol>Add Passkey</uicontrol>.</cmd>
+        <stepresult>Your device prompts for biometric or PIN authentication.</stepresult>
+      </step>
+      <step>
+        <cmd>Authenticate using your fingerprint, face recognition, or PIN.</cmd>
+        <stepresult>SecurePath confirms the passkey is enrolled.</stepresult>
+      </step>
+    </steps>
+    <result>
+      <p>The passkey is registered. On subsequent logins, SecurePath will prompt for biometric or PIN authentication instead of your account password.</p>
+    </result>
+  </taskbody>
+</task>
