@@ -23,7 +23,11 @@ Before starting:
 
 - Your GitHub repository is **public**. GitHub Pages on a free account only works with public repositories. Check: open the repository in a browser. If you see a lock icon next to the repository name, go to Settings → Danger Zone → Change repository visibility → Make public.
 - Python is installed on your machine. Check: open a terminal and type `python --version` or `python3 --version`. If Python is not installed, download it from [python.org](https://www.python.org/).
-- Your GitHub repository is cloned to your local machine (or you can download it as a ZIP and unzip it).
+- Your GitHub repository is cloned to your local machine. Open a terminal and run:
+  ```
+  git clone https://github.com/[your-github-username]/securepath-docs-[your-github-username]
+  ```
+  If you do not have git installed, download the repository as a ZIP instead: open your repository on GitHub, click **Code → Download ZIP**, and unzip it.
 
 > **Getting unstuck with technical steps:** [Claude.ai](https://claude.ai) can give you immediate, step-by-step help for your specific operating system. Tell it what you need to do. Example prompts you can use as-is:
 > - *"I am on a Mac. How do I open a terminal and check if Python is installed?"*
