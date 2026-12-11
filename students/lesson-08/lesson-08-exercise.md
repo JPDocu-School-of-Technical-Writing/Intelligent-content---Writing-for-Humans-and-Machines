@@ -70,9 +70,19 @@ Create a new file named `mkdocs.yml` in that root folder. Add the following cont
 ```yaml
 site_name: SecurePath Documentation
 docs_dir: docs
+theme:
+  name: material
 ```
 
 Save the file.
+
+---
+
+## Step 3 — Add a home page
+
+MkDocs requires a `docs/index.md` file to serve the site's home page. Without it, the site opens to a 404 error.
+
+In your `docs/` folder, create a file named `index.md`. Add a brief introduction — one heading and two or three sentences describing what the documentation covers. Commit it with the message: `Add home page`
 
 ---
 
