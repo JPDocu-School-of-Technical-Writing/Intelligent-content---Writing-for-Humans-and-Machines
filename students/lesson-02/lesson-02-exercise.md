@@ -28,7 +28,7 @@ Before writing begins, an information architect looks at raw content and asks: w
 ## Overview
 ## Example
 ```
-[Full template](https://github.com/JordanStanchev/AI-Technical-Writer---Using-Skills-to-Write/blob/main/docs/_templates/template-concept.md)
+[Full template](../templates/template-concept.md)
 
 ---
 
@@ -44,7 +44,7 @@ Before writing begins, an information architect looks at raw content and asks: w
       Result: [What happens]
 ## Result
 ```
-[Full template](https://github.com/JordanStanchev/AI-Technical-Writer---Using-Skills-to-Write/blob/main/docs/_templates/template-task.md)
+[Full template](../templates/template-task.md)
 
 ---
 
@@ -57,7 +57,7 @@ Before writing begins, an information architect looks at raw content and asks: w
 ## [Section heading]
 | [Column 1] | [Column 2] |
 ```
-[Full template](https://github.com/JordanStanchev/AI-Technical-Writer---Using-Skills-to-Write/blob/main/docs/_templates/template-reference.md)
+[Full template](../templates/template-reference.md)
 
 ---
 
@@ -69,7 +69,7 @@ Before writing begins, an information architect looks at raw content and asks: w
 [Answer — complete in isolation. Include every value, step, condition,
 or action the reader needs. Do not assume the reader has read anything else.]
 ```
-[Full template](https://github.com/JordanStanchev/AI-Technical-Writer---Using-Skills-to-Write/blob/main/docs/_templates/template-qa.md)
+[Full template](../templates/template-qa.md)
 
 ---
 

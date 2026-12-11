@@ -5,7 +5,7 @@ You will work as a solo technical writer, documenting a software product or feat
 - The instructor must approve the software product or feature you want to document. If you cannot choose a product, let Jordan know and he will suggest one for you.
 - You must work in a GitHub repository with a `docs/` folder. Structure the directory to reflect your information model.
 - Your documentation must contain at least **10 topics** (1 topic = 1 Markdown file).
-- Use all four topic types (minimum: 1 concept, 3 tasks, 1 reference, 2 Q&A). Use the instructor's templates to structure each topic.
+- Use all four topic types (minimum: 1 concept, 3 tasks, 1 reference, 2 Q&A). Use the templates in the [`templates/`](templates/) folder to structure each topic.
 - All topics must include YAML frontmatter with the required fields: `type`, `subject`, `audience`, and `product`.
 - Include images where relevant. All images must have alt text.
 - Write in English for a clearly defined target audience.
