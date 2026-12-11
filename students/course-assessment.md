@@ -12,7 +12,7 @@ You will work as a solo technical writer, documenting a software product or feat
 - Include images where relevant. All images must have alt text.
 - Write in English for a clearly defined target audience.
 - Your `docs/` folder must include an `index.md` file that serves as the home page of the published site.
-- Publish the documentation as a website using MkDocs and GitHub Pages. Submit a working published URL.
+- Publish the documentation as a website using MkDocs and GitHub Pages. Your published site will be live at `https://[your-github-username].github.io/[your-repo-name]/`. Submit that URL.
 - In your repository, include a file named `analysis-report.md` with: your target audience, your information model design, and 2–3 sentences explaining how your published documentation could serve as a knowledge base for an AI assistant.
 
 **Individual project due on [DATE]**
