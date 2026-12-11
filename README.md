@@ -1,6 +1,6 @@
 # Intelligent Content — Writing for Humans and Machines
 
-Course materials for **Intelligent Content — Writing for Humans and Machines**, taught by Jordan Stanchev at the University of Strasbourg.
+Course materials for **Intelligent Content — Writing for Humans and Machines**, taught by Jordan Stanchev.
 
 This repository contains exercise files and glossaries for each lesson. You will fork it in Lesson 1 and use your fork to submit your exercise answers for Lessons 1–3.
 
