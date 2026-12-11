@@ -70,12 +70,13 @@ Choose one violation and write the corrected version. For example: if a step con
 
 ## Save your answers
 
-In your forked repository:
-
-1. Click **Add file → Create new file**.
-2. Name the file: `lesson-03-answers.md`
-3. Write your answers to all three questions. For each violation you identify, quote the specific sentence or section and name the rule it breaks.
-4. Commit with the message: `Lesson 3 answers`
+1. Go to the main page of your forked repository.
+2. Click into the `students/lesson-03/` folder.
+3. Click **Add file** → **Create new file**.
+4. In the filename field, type: `lesson-03-answers.md`
+5. Write your answers to all three questions. For each violation you identify, quote the specific sentence or section and name the rule it breaks.
+6. Scroll down to **Commit changes**, leave the default branch selected, and click **Commit changes**.
+7. Enter the commit message: `Lesson 3 answers`
 
 ---
 
