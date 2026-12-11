@@ -22,7 +22,7 @@ This exercise follows the demo. You will set up MkDocs, build the site, and chec
 Before starting:
 
 - Your GitHub repository is **public**. GitHub Pages on a free account only works with public repositories. Check: open the repository in a browser. If you see a lock icon next to the repository name, go to Settings → Danger Zone → Change repository visibility → Make public.
-- Python is installed on your machine. Check: open a terminal and type `python --version` or `python3 --version`. If Python is not installed, download it from [python.org](https://www.python.org/).
+- Python is installed on your machine. Check: open a terminal and type `python3 --version` (Mac) or `python --version` (Windows). If Python is not installed, download it from [python.org](https://www.python.org/).
 - Your GitHub repository is cloned to your local machine. Open a terminal and run:
   ```
   git clone https://github.com/[your-github-username]/securepath-docs-[your-github-username]
@@ -41,8 +41,16 @@ Before starting:
 
 Open a terminal. Run:
 
+**Mac:**
+```
+pip3 install mkdocs
+pip3 install mkdocs-material
+```
+
+**Windows:**
 ```
 pip install mkdocs
+pip install mkdocs-material
 ```
 
 Verify the installation:
