@@ -11,7 +11,7 @@ You will read a short, unstructured support document about the SecurePath passke
 
 You will use a GitHub repository throughout this course. Set it up now — it takes two minutes.
 
-1. Go to the course repository: `https://github.com/JordanStanchev/Intelligent-content---Writing-for-Humans-and-Machines`
+1. Go to the course repository: `https://github.com/JPDocu-School-of-Technical-Writing/Intelligent-content---Writing-for-Humans-and-Machines`
 2. Click **Fork** (top right of the page).
 3. Click **Create fork**.
 
