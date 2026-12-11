@@ -25,6 +25,12 @@ Before starting:
 - Python is installed on your machine. Check: open a terminal and type `python --version` or `python3 --version`. If Python is not installed, download it from [python.org](https://www.python.org/).
 - Your GitHub repository is cloned to your local machine (or you can download it as a ZIP and unzip it).
 
+> **Getting unstuck with technical steps:** Before asking the instructor, ask [Claude.ai](https://claude.ai). Tell it your operating system and what you need to do. Example prompts you can use as-is:
+> - *"I am on a Mac. How do I open a terminal and check if Python is installed?"*
+> - *"I am on Windows. Walk me through installing Python and then running `pip install mkdocs`."*
+> - *"I ran `pip install mkdocs` and got this error: [paste the error here]. How do I fix it?"*
+> - *"I need to clone a GitHub repository to my local machine. I am on Windows. What do I need and how do I do it?"*
+
 ---
 
 ## Step 1 — Install MkDocs
